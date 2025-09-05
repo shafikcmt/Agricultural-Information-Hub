@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agricultural Information Hub</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Bootstrap Icons CDN -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+
+ <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+ <!-- Navbar with Section Links -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-success fixed-top shadow-sm">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">AgriHub</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" 
+            aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto fw-semibold">
+        <li class="nav-item">
+          <a class="nav-link active" href="#hero">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#farming-guides">Guides</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#feature">Feature</a>
+        </li>
+      
+        <li class="nav-item">
+          <a class="nav-link" href="#contact">Contact</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<section id="hero" class="hero d-flex align-items-center text-center" 
+         style="height:100vh; background: url('images/hero.jpg') no-repeat center center/cover; background-attachment: fixed;">
+  <div class="container">
+    <div class="hero-content bg-dark bg-opacity-50 p-5 rounded">
+      <h1 class="text-warning mb-3">Welcome to Agricultural Information Hub</h1>
+      <p class="text-light mb-4 fs-5">
+        Get the latest insights on crops, weather forecasts, market trends, and sustainable farming practices.
+      </p>
+      <a href="#farming-guides" class="btn btn-warning btn-lg fw-bold">Explore Now</a>
+    </div>
+  </div>
+</section>
+
+  <!-- Introduction Section -->
+  <section id="farming-guides" class="intro py-5 bg-light">
+    <div class="container text-center">
+      <h2 class="mb-4 text-success fw-bold">Introduction to Agricultural Information Hub</h2>
+      <p class="lead text-muted mb-5">
+        The Agricultural Information Hub is designed to empower farmers, researchers, and communities 
+        with accurate and timely information. We provide crop management tips, real-time weather updates, 
+        and market insights to support sustainable farming practices and improve livelihoods.
+      </p>
+
+      <!-- Cards Row -->
+      <div class="row g-4">
+        <!-- Crops Card -->
+        <div class="col-md-4">
+          <div class="card h-100 shadow-lg border-0">
+            <img src="https://images.unsplash.com/photo-1582515073490-39981397c445?auto=format&fit=crop&w=800&q=80" 
+                 class="card-img-top" alt="Crops">
+            <div class="card-body">
+              <h5 class="card-title text-success">Crops</h5>
+              <p class="card-text text-muted">
+                Learn about modern farming practices, crop care tips, and techniques to boost productivity.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Weather Card -->
+        <div class="col-md-4">
+          <div class="card h-100 shadow-lg border-0">
+            <img src="images/weather.jpg" 
+                 class="card-img-top" alt="Weather">
+            <div class="card-body">
+              <h5 class="card-title text-success">Weather</h5>
+              <p class="card-text text-muted">
+                Stay updated with real-time weather forecasts to plan your agricultural activities effectively.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Market Card -->
+        <div class="col-md-4">
+          <div class="card h-100 shadow-lg border-0">
+            <img src="images/market.jpg" 
+                 class="card-img-top" alt="Market">
+            <div class="card-body">
+              <h5 class="card-title text-success">Market</h5>
+              <p class="card-text text-muted">
+                Get insights into agricultural markets, pricing trends, and trade opportunities for better income.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<!-- Featured Section with Videos and Icons -->
+<section id="feature" class="featured py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center text-success fw-bold mb-4">Featured Sections</h2>
+    <p class="text-center text-muted mb-5">
+      Explore our featured resources to gain knowledge on sustainable farming, detailed crop insights, 
+      and effective pest management strategies for better yields.
+    </p>
+
+    <div class="row g-4">
+
+      <!-- Farming Guides -->
+      <div class="col-lg-4 col-md-6">
+        <div class="card h-100 shadow-lg border-0 hover-card">
+          <img src="images/guide.jpg" 
+               class="card-img-top" alt="Farming Guides">
+          <div class="card-body">
+            <h5 class="card-title text-success fw-bold">
+              <i class="bi bi-book"></i> Farming Guides
+            </h5>
+            <p class="card-text text-muted">
+              Collection of guides and tutorials covering farming practices, techniques, and methodologies. Categorized by crop types, seasons, and methods. Step-by-step instructions with tips for effective farming.
+            </p>
+            <!-- Video Tutorial -->
+            <div class="ratio ratio-16x9 mb-3">
+              <iframe src="https://www.youtube.com/embed/lRyXlvIJFWI?si=ia68RCG2eLE50t5D" title="Farming Practices Video" allowfullscreen></iframe>
+            </div>
+            <a href="#" class="btn btn-success btn-sm">Read More</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Crop Details -->
+      <div class="col-lg-4 col-md-6">
+        <div class="card h-100 shadow-lg border-0 hover-card">
+          <img src="images/crops.jpg" 
+               class="card-img-top" alt="Crop Details">
+          <div class="card-body">
+            <h5 class="card-title text-success fw-bold">
+              <i class="bi bi-tree"></i> Crop Details
+            </h5>
+            <p class="card-text text-muted">
+              Detailed information on crops including varieties, cultivation methods, soil requirements, and harvesting. Organized by grains, fruits, vegetables, and cash crops with images, nutritional values, and uses.
+            </p>
+            <!-- Video Tutorial -->
+            <div class="ratio ratio-16x9 mb-3">
+              <iframe src="https://www.youtube.com/embed/Nk83ASvbNKk?si=JH6z60XcY2r0r303" title="Crop Details Video" allowfullscreen></iframe>
+            </div>
+            <a href="#" class="btn btn-success btn-sm">Read More</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pest Control -->
+      <div class="col-lg-4 col-md-6 mx-md-auto">
+        <div class="card h-100 shadow-lg border-0 hover-card">
+          <img src="images/control.jpg" 
+               class="card-img-top" alt="Pest Control">
+          <div class="card-body">
+            <h5 class="card-title text-success fw-bold">
+              <i class="bi bi-shield-fill-check"></i> Pest Control Strategies
+            </h5>
+            <p class="card-text text-muted">
+              Integrated pest management strategies including biological and organic remedies. Tips for monitoring, early detection, and effective treatment of pest infestations.
+            </p>
+            <!-- Video Tutorial -->
+            <div class="ratio ratio-16x9 mb-3">
+              <iframe src="https://www.youtube.com/embed/AVSs-EkYTCo?si=nsU74wWZuXHAV--v" title="Pest Control Video" allowfullscreen></iframe>
+            </div>
+            <a href="#" class="btn btn-success btn-sm">Read More</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- Contact Section -->
+<section id="contact" class="contact py-5 bg-white">
+  <div class="container">
+    <h2 class="text-center text-success fw-bold mb-4">Contact Us</h2>
+    <p class="text-center text-muted mb-5">
+      Submit your inquiries, seek expert advice, or request additional information. You can also attach documents or images for better assistance.
+    </p>
+
+    <div class="row justify-content-center">
+      <div class="col-lg-8">
+        <div class="card shadow-lg border-0 p-4 hover-card">
+          <form>
+            <div class="mb-3">
+              <label for="name" class="form-label">Name <span class="text-danger">*</span></label>
+              <input type="text" class="form-control" id="name" placeholder="Your full name" required>
+            </div>
+
+            <div class="mb-3">
+              <label for="email" class="form-label">Email <span class="text-danger">*</span></label>
+              <input type="email" class="form-control" id="email" placeholder="Your email address" required>
+            </div>
+
+            <div class="mb-3">
+              <label for="subject" class="form-label">Subject / Area of Expertise</label>
+              <input type="text" class="form-control" id="subject" placeholder="e.g., Crop Advice, Pest Management">
+            </div>
+
+            <div class="mb-3">
+              <label for="message" class="form-label">Message <span class="text-danger">*</span></label>
+              <textarea class="form-control" id="message" rows="5" placeholder="Your message here" required></textarea>
+            </div>
+
+            <div class="mb-3">
+              <label for="attachment" class="form-label">Attachment (Optional)</label>
+              <input type="file" class="form-control" id="attachment" accept="image/*,application/pdf">
+            </div>
+
+            <button type="submit" class="btn btn-success w-100">Submit</button>
+          </form>
+
+          <!-- Direct Contact Info -->
+          <div class="mt-4 text-center">
+            <p class="mb-1"><strong>Phone:</strong> +880 1234 567890</p>
+            <p class="mb-1"><strong>Email:</strong> support@agrihub.com</p>
+            <p class="mb-0"><strong>Address:</strong> Agricultural Extension Service, Dhaka, Bangladesh</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+<!-- Footer Section -->
+<footer class="footer bg-dark text-light pt-5 pb-4 mt-5">
+  <div class="container text-center text-md-start">
+    <div class="row">
+
+      <!-- About -->
+      <div class="col-md-4 mb-4">
+        <h5 class="text-success fw-bold">AgriHub</h5>
+        <p class="small text-light">
+          Your trusted Agricultural Information Hub. Stay updated with crops, 
+          weather forecasts, market insights, and sustainable farming practices.
+        </p>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-md-4 mb-4">
+        <h5 class="text-success fw-bold">Quick Links</h5>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-light text-decoration-none">Home</a></li>
+          <li><a href="#" class="text-light text-decoration-none">Crops</a></li>
+          <li><a href="#" class="text-light text-decoration-none">Weather</a></li>
+          <li><a href="#" class="text-light text-decoration-none">Market</a></li>
+          <li><a href="#" class="text-light text-decoration-none">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact Info -->
+      <div class="col-md-4 mb-4">
+        <h5 class="text-success fw-bold">Contact Us</h5>
+        <p class="small mb-1"><i class="bi bi-geo-alt-fill text-success"></i> Green Valley, Agriculture Road</p>
+        <p class="small mb-1"><i class="bi bi-telephone-fill text-success"></i> +880 123 456 789</p>
+        <p class="small"><i class="bi bi-envelope-fill text-success"></i> support@agrihub.com</p>
+
+        <!-- Social Links -->
+        <div>
+          <a href="#" class="text-success fs-5 me-3"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="text-success fs-5 me-3"><i class="bi bi-twitter"></i></a>
+          <a href="#" class="text-success fs-5"><i class="bi bi-instagram"></i></a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Copyright -->
+    <div class="text-center border-top border-secondary pt-3 mt-3">
+      <p class="mb-0 small">© 2025 AgriHub | All Rights Reserved</p>
+    </div>
+  </div>
+</footer>
+
+
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
